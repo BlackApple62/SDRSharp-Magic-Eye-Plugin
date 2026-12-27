@@ -30,7 +30,7 @@ The files in this zip archive will add an old-style "Magic Eye", or else "Cat's 
 
 This plugin is donated for *free* to the huge SDR# users community.<br>
 
-For comments: https://twitter.com/BlackApple62
+For comments: https://x.com/BlackApple62
 
 A beautiful internet source on "Magic Eyes" (credits to Howard in Randolph, Massachusetts): http://www.magiceyetubes.com/
 
